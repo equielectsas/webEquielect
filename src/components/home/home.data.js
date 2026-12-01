@@ -2,12 +2,12 @@ export const BRANDS = [
   {
     name: "Equielect",
     images: {
-      mobile: "/assets/Sliderhome/BANNER_MOBILE_NAVIDAD.png",
-      mobile2x: "/assets/Sliderhome/BANNER_MOBILE_NAVIDAD.png",
-      tablet: "/assets/Sliderhome/BANNER_TABLET_NAVIDAD.png",
-      tablet2x: "/assets/Sliderhome/BANNER_TABLET_NAVIDAD.png",
-      desktop: "/assets/Sliderhome/BANNER_PC_WINDOWS_NAVIDAD.png",
-      desktop2x: "/assets/Sliderhome/BANNER_MAC_NAVIDAD.png",
+      mobile: "/assets/Sliderhome/mobile/navidadvcpmob.png",
+      mobile2x: "/assets/Sliderhome/mobile/navidadvcpmob.png",
+      tablet: "/assets/Sliderhome/tablet/navidadvcp_tab.png",
+      tablet2x: "/assets/Sliderhome/tablet/navidadvcp_tab.png",
+      desktop: "/assets/Sliderhome/desktop/navidadvcp_wnd.png",
+      desktop2x: "/assets/Sliderhome/desktop/navidadvcp_mac.png",
     },
   },
   {
