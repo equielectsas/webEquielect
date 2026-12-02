@@ -61,6 +61,16 @@ export default function HomeHeroSlider({ brands = [], intervalMs = 4000 }) {
               </picture>
 
               <div className="absolute inset-0 bg-black/15 pointer-events-none" />
+
+              {b.whatsappLink ? (
+                <a
+                  href={b.whatsappLink}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="absolute z-10 right-[2%] sm:right-[3%] top-[28%] sm:top-[32%] w-[42%] sm:w-[28%] h-[42%] sm:h-[36%] cursor-pointer"
+                  aria-label={`Contactar por WhatsApp sobre ${b.name}`}
+                />
+              ) : null}
             </div>
           );
         })}

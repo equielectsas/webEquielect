@@ -20,6 +20,11 @@ export const BRANDS = [
       desktop: "/assets/Sliderhome/desktop/ban_wnd_sch_2027.png",
       desktop2x: "/assets/Sliderhome/desktop/ban_mac_sch_2027.png",
     },
+    whatsappLink:
+      "https://wa.me/573146453033?text=" +
+      encodeURIComponent(
+        "Hola, quiero información sobre productos Schneider Electric. ¿Me pueden asesorar?"
+      ),
   },
   {
     name: "Prysmian",
