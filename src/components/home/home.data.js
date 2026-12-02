@@ -21,7 +21,7 @@ export const BRANDS = [
       desktop2x: "/assets/Sliderhome/desktop/ban_mac_sch_2027.png",
     },
     whatsappLink:
-      "https://wa.me/573146453033?text=" +
+      "https://wa.me/573104010306?text=" +
       encodeURIComponent(
         "Hola, quiero información sobre productos Schneider Electric. ¿Me pueden asesorar?"
       ),
