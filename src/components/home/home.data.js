@@ -13,12 +13,12 @@ export const BRANDS = [
   {
     name: "Schneider",
     images: {
-      mobile: "/assets/Sliderhome/mobile/n_schneider_m.png",
-      mobile2x: "/assets/Sliderhome/mobile/n_schneider_m.png",
-      tablet: "/assets/Sliderhome/tablet/n_schneider_t.jpg",
-      tablet2x: "/assets/Sliderhome/tablet/n_schneider_t.jpg",
-      desktop: "/assets/Sliderhome/desktop/sch_w.jpg",
-      desktop2x: "/assets/Sliderhome/desktop/mac_s.jpg",
+      mobile: "/assets/Sliderhome/mobile/ban_mov_2027_sch.png",
+      mobile2x: "/assets/Sliderhome/mobile/ban_mov_2027_sch.png",
+      tablet: "/assets/Sliderhome/tablet/ban_tab_2027_sch.png",
+      tablet2x: "/assets/Sliderhome/tablet/ban_tab_2027_sch.png",
+      desktop: "/assets/Sliderhome/desktop/ban_wnd_sch_2027.png",
+      desktop2x: "/assets/Sliderhome/desktop/ban_mac_sch_2027.png",
     },
   },
   {
