@@ -52,6 +52,7 @@ export const BRANDS = [
       encodeURIComponent(
         "Hola, quiero información sobre productos Legrand. ¿Me pueden asesorar?"
       ),
+    whatsappClickArea: "full",
   },
 ];
 

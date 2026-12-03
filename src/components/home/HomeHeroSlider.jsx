@@ -67,7 +67,12 @@ export default function HomeHeroSlider({ brands = [], intervalMs = 4000 }) {
                   href={b.whatsappLink}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="absolute z-10 right-[2%] sm:right-[3%] top-[28%] sm:top-[32%] w-[42%] sm:w-[28%] h-[42%] sm:h-[36%] cursor-pointer"
+                  className={[
+                    "absolute z-10 cursor-pointer",
+                    b.whatsappClickArea === "full"
+                      ? "inset-0"
+                      : "right-[2%] sm:right-[3%] top-[28%] sm:top-[32%] w-[42%] sm:w-[28%] h-[42%] sm:h-[36%]",
+                  ].join(" ")}
                   aria-label={`Contactar por WhatsApp sobre ${b.name}`}
                 />
               ) : null}
