@@ -54,6 +54,23 @@ export const BRANDS = [
       ),
     whatsappClickArea: "full",
   },
+  {
+    name: "Telemecanique",
+    images: {
+      mobile: "/assets/banners/desktop/ban_telemecanique2027.png",
+      mobile2x: "/assets/banners/desktop/ban_telemecanique2027.png",
+      tablet: "/assets/banners/desktop/ban_telemecanique2027.png",
+      tablet2x: "/assets/banners/desktop/ban_telemecanique2027.png",
+      desktop: "/assets/banners/desktop/ban_telemecanique2027.png",
+      desktop2x: "/assets/banners/desktop/ban_telemecanique2027.png",
+    },
+    whatsappLink:
+      "https://wa.me/573104629893?text=" +
+      encodeURIComponent(
+        "Hola, quiero información sobre productos Telemecanique. ¿Me pueden asesorar?"
+      ),
+    whatsappClickArea: "full",
+  },
 ];
 
 export const QUICK_CATEGORIES = [
