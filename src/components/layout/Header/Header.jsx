@@ -521,8 +521,8 @@ export default function Header() {
                 <Image
                   src="/assets/Logs/logoeqnavideño.png"
                   alt="Equielect"
-                  width={125}
-                  height={40}
+                  width={145}
+                  height={60}
                   className="hidden md:block object-contain w-full h-auto"
                   sizes="125px"
                   priority
@@ -531,8 +531,8 @@ export default function Header() {
                 <Image
                   src="/assets/Logs/logomovilnavideño.png"
                   alt="Equielect"
-                  width={50}
-                  height={25}
+                  width={65}
+                  height={35}
                   className="md:hidden object-contain"
                   style={{ width: "auto", height: "auto" }}
                   sizes="(max-width: 50px) 100vw, 90px"
