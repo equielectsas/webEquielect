@@ -521,21 +521,21 @@ export default function Header() {
                 <Image
                   src="/assets/Logs/logoeqnavideño.png"
                   alt="Equielect"
-                  width={145}
-                  height={60}
+                  width={190}
+                  height={78}
                   className="hidden md:block object-contain w-full h-auto"
-                  sizes="125px"
+                  sizes="190px"
                   priority
                 />
 
                 <Image
                   src="/assets/Logs/logomovilnavideño.png"
                   alt="Equielect"
-                  width={65}
-                  height={35}
+                  width={88}
+                  height={48}
                   className="md:hidden object-contain"
                   style={{ width: "auto", height: "auto" }}
-                  sizes="(max-width: 50px) 100vw, 90px"
+                  sizes="88px"
                   priority
                 />
               </Link>
