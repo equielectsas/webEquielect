@@ -2,10 +2,10 @@ export const BRANDS = [
   {
     name: "Equielect",
     images: {
-      mobile: "/assets/Sliderhome/mobile/navidadvcpmob.png",
-      mobile2x: "/assets/Sliderhome/mobile/navidadvcpmob.png",
-      tablet: "/assets/Sliderhome/tablet/navidadvcp_tab.png",
-      tablet2x: "/assets/Sliderhome/tablet/navidadvcp_tab.png",
+      mobile: "/assets/Sliderhome/mobile/navidadvcp_mob.png",
+      mobile2x: "/assets/Sliderhome/mobile/navidadvcp_mob.png",
+      tablet: "/assets/Sliderhome/navidadvcp_tab.png",
+      tablet2x: "/assets/Sliderhome/navidadvcp_tab.png",
       desktop: "/assets/Sliderhome/desktop/navidadvcp_wnd.png",
       desktop2x: "/assets/Sliderhome/desktop/navidadvcp_mac.png",
     },
@@ -13,10 +13,10 @@ export const BRANDS = [
   {
     name: "Schneider",
     images: {
-      mobile: "/assets/Sliderhome/mobile/ban_mov_2027_sch.png",
-      mobile2x: "/assets/Sliderhome/mobile/ban_mov_2027_sch.png",
-      tablet: "/assets/Sliderhome/tablet/ban_tab_2027_sch.png",
-      tablet2x: "/assets/Sliderhome/tablet/ban_tab_2027_sch.png",
+      mobile: "/assets/Sliderhome/mobile/ban_mob_2027_sch.png",
+      mobile2x: "/assets/Sliderhome/mobile/ban_mob_2027_sch.png",
+      tablet: "/assets/Sliderhome/ban_tab_2027_sch.png",
+      tablet2x: "/assets/Sliderhome/ban_tab_2027_sch.png",
       desktop: "/assets/Sliderhome/desktop/ban_wnd_sch_2027.png",
       desktop2x: "/assets/Sliderhome/desktop/ban_mac_sch_2027.png",
     },
