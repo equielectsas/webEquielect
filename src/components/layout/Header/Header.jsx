@@ -519,7 +519,7 @@ export default function Header() {
             >
               <Link href="/" className="flex items-center">
                 <Image
-                  src="/assets/Logs/Logo-equielect.jpeg"
+                  src="/assets/Logs/logoeqnavideño.png"
                   alt="Equielect"
                   width={125}
                   height={40}
@@ -529,7 +529,7 @@ export default function Header() {
                 />
 
                 <Image
-                  src="/assets/Logs/LogoEQmovil.jpg"
+                  src="/assets/Logs/logomovilnavideño.png"
                   alt="Equielect"
                   width={50}
                   height={25}
