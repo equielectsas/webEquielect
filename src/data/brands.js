@@ -7,14 +7,18 @@ export const brands = [
       "Schneider Electric es un líder mundial en tecnología energética, especializado en la gestión de energía, automatización industrial y transformación digital de hogares y empresas para mejorar su sostenibilidad. Con origen en el siglo XIX, la empresa proporciona soluciones que incluyen dispositivos inteligentes y software para centros de datos, industrias e infraestructuras. ",
     // Imágenes responsive
     images: {
-      mobile: "/assets/banners/mobile/new_schne.png",
-      mobile2x: "/assets/banners/mobile/new_schne.png",
-      tablet: "/assets/banners/tablet/new_schne.png",
-      tablet2x: "/assets/banners/tablet/new_schne.png",
-      desktop: "/assets/banners/desktop/new_schne.png",
-      desktop2x: "/assets/banners/desktop/new_schne.png",
+      mobile: "/assets/banners/mobile/ban_wnd_sch_2027.png",
+      mobile2x: "/assets/banners/mobile/ban_wnd_sch_2027.png",
+      tablet: "/assets/banners/tablet/ban_wnd_sch_2027.png",
+      tablet2x: "/assets/banners/tablet/ban_wnd_sch_2027.png",
+      desktop: "/assets/banners/desktop/ban_wnd_sch_2027.png",
+      desktop2x: "/assets/banners/desktop/ban_wnd_sch_2027.png",
     },
-    bannerLink: "https://bit.ly/4w26P6M",
+    whatsappLink:
+      "https://wa.me/573104010306?text=" +
+      encodeURIComponent(
+        "Hola, quiero información sobre productos Schneider Electric. ¿Me pueden asesorar?"
+      ),
       
   // ✅ 3 imágenes (cards) manuales para mostrar debajo de “Productos destacados”
   featuredCards: [

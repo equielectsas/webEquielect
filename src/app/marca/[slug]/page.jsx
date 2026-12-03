@@ -326,9 +326,9 @@ export default function BrandPage({ params }) {
       <section className="w-full">
         <div className="w-full bg-slate-50">
           {!!banner1x &&
-            (brand.bannerLink ? (
+            (brand.whatsappLink || brand.bannerLink ? (
               <a
-                href={brand.bannerLink}
+                href={brand.whatsappLink || brand.bannerLink}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="block cursor-pointer hover:opacity-95 transition-opacity"
