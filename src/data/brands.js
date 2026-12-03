@@ -7,12 +7,12 @@ export const brands = [
       "Schneider Electric es un líder mundial en tecnología energética, especializado en la gestión de energía, automatización industrial y transformación digital de hogares y empresas para mejorar su sostenibilidad. Con origen en el siglo XIX, la empresa proporciona soluciones que incluyen dispositivos inteligentes y software para centros de datos, industrias e infraestructuras. ",
     // Imágenes responsive
     images: {
-      mobile: "/assets/banners/mobile/ban_wnd_sch_2027.png",
-      mobile2x: "/assets/banners/mobile/ban_wnd_sch_2027.png",
-      tablet: "/assets/banners/tablet/ban_wnd_sch_2027.png",
-      tablet2x: "/assets/banners/tablet/ban_wnd_sch_2027.png",
-      desktop: "/assets/banners/desktop/ban_wnd_sch_2027.png",
-      desktop2x: "/assets/banners/desktop/ban_wnd_sch_2027.png",
+      mobile: "/assets/Sliderhome/mobile/ban_mob_2027_sch.png",
+      mobile2x: "/assets/Sliderhome/mobile/ban_mob_2027_sch.png",
+      tablet: "/assets/Sliderhome/ban_tab_2027_sch.png",
+      tablet2x: "/assets/Sliderhome/ban_tab_2027_sch.png",
+      desktop: "/assets/Sliderhome/desktop/ban_wnd_sch_2027.png",
+      desktop2x: "/assets/Sliderhome/desktop/ban_mac_sch_2027.png",
     },
     whatsappLink:
       "https://wa.me/573104010306?text=" +
@@ -293,13 +293,18 @@ export const brands = [
       "Una marca líder mundial con más de 90 años de experiencia especializada en el diseño y fabricación de sensores y tecnología de automatización para la seguridad de máquinas.",
     // Imágenes responsive
     images: {
-      mobile: "/assets/banners/mobile/panduit_m.png",
-      mobile2x: "/assets/banners/mobile/panduit_m2x.png",
-      tablet: "/assets/banners/tablet/panduit_t.png",
-      tablet2x: "/assets/banners/tablet/panduit_t2x.png",
-      desktop: "/assets/banners/desktop/banner_tl.jpg",
-      desktop2x: "/assets/banners/desktop/banner_tl.jpg",
+      mobile: "/assets/banners/desktop/ban_telemecanique2027.png",
+      mobile2x: "/assets/banners/desktop/ban_telemecanique2027.png",
+      tablet: "/assets/banners/desktop/ban_telemecanique2027.png",
+      tablet2x: "/assets/banners/desktop/ban_telemecanique2027.png",
+      desktop: "/assets/banners/desktop/ban_telemecanique2027.png",
+      desktop2x: "/assets/banners/desktop/ban_telemecanique2027.png",
     },
+    whatsappLink:
+      "https://wa.me/573104629893?text=" +
+      encodeURIComponent(
+        "Hola, quiero información sobre productos Telemecanique. ¿Me pueden asesorar?"
+      ),
          
   // ✅ 3 imágenes (cards) manuales para mostrar debajo de “Productos destacados”
   featuredCards: [
