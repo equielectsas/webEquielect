@@ -68,6 +68,11 @@ export const brands = [
       desktop: "/assets/banners/desktop/legrand.jpg",
       desktop2x: "/assets/banners/desktop/legrand.jpg",
     },
+    whatsappLink:
+      "https://wa.me/573106084018?text=" +
+      encodeURIComponent(
+        "Hola, quiero información sobre productos Legrand. ¿Me pueden asesorar?"
+      ),
          
   // ✅ 3 imágenes (cards) manuales para mostrar debajo de “Productos destacados”
   featuredCards: [

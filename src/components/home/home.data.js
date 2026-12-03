@@ -40,13 +40,18 @@ export const BRANDS = [
   {
     name: "Legrand",
     images: {
-      mobile: "/assets/Sliderhome/mobile/slider_legrand.png",
-      mobile2x: "/assets/Sliderhome/mobile/slider_legrand.png",
-      tablet: "/assets/Sliderhome/tablet/slider_tablet_legrand.png",
-      tablet2x: "/assets/Sliderhome/tablet/slider_tablet_legrand.png",
-      desktop: "/assets/Sliderhome/desktop/bannerleg_pc.png",
-      desktop2x: "/assets/Sliderhome/desktop/bannerleg_mac.png",
+      mobile: "/assets/Sliderhome/mobile/legrandmovil.png",
+      mobile2x: "/assets/Sliderhome/mobile/legrandmovil.png",
+      tablet: "/assets/Sliderhome/tablet/legrandtablet.png",
+      tablet2x: "/assets/Sliderhome/tablet/legrandtablet.png",
+      desktop: "/assets/Sliderhome/desktop/legrandwnd.png",
+      desktop2x: "/assets/Sliderhome/desktop/legrandmac.png",
     },
+    whatsappLink:
+      "https://wa.me/573106084018?text=" +
+      encodeURIComponent(
+        "Hola, quiero información sobre productos Legrand. ¿Me pueden asesorar?"
+      ),
   },
 ];
 
