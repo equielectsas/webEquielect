@@ -57,12 +57,12 @@ export const BRANDS = [
   {
     name: "Telemecanique",
     images: {
-      mobile: "/assets/banners/desktop/ban_telemecanique2027.png",
-      mobile2x: "/assets/banners/desktop/ban_telemecanique2027.png",
-      tablet: "/assets/banners/desktop/ban_telemecanique2027.png",
-      tablet2x: "/assets/banners/desktop/ban_telemecanique2027.png",
-      desktop: "/assets/banners/desktop/ban_telemecanique2027.png",
-      desktop2x: "/assets/banners/desktop/ban_telemecanique2027.png",
+      mobile: "/assets/Sliderhome/mobile/telemecaniquemovil.png",
+      mobile2x: "/assets/Sliderhome/mobile/telemecaniquemovil.png",
+      tablet: "/assets/Sliderhome/tablet/telemecaniquetablet.png",
+      tablet2x: "/assets/Sliderhome/tablet/telemecaniquetablet.png",
+      desktop: "/assets/Sliderhome/desktop/telemecaniquewnd.png",
+      desktop2x: "/assets/Sliderhome/desktop/telemecaniquemac.png",
     },
     whatsappLink:
       "https://wa.me/573104629893?text=" +
