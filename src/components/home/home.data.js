@@ -29,12 +29,12 @@ export const BRANDS = [
   {
     name: "Prysmian",
     images: {
-      mobile: "/assets/Sliderhome/mobile/slider_prysmian.png",
-      mobile2x: "/assets/Sliderhome/mobile/slider_prysmian.png",
-      tablet: "/assets/Sliderhome/tablet/slider_tablet_prysmian.png",
-      tablet2x: "/assets/Sliderhome/tablet/slider_tablet_prysmian.png",
-      desktop: "/assets/Sliderhome/desktop/bannerproc_pc.png",
-      desktop2x: "/assets/Sliderhome/desktop/bannerproc_mac.png",
+      mobile: "/assets/Sliderhome/mobile/procablesmovil27.png",
+      mobile2x: "/assets/Sliderhome/mobile/procablesmovil27.png",
+      tablet: "/assets/Sliderhome/tablet/procablestablet27.png",
+      tablet2x: "/assets/Sliderhome/tablet/procablestablet27.png",
+      desktop: "/assets/Sliderhome/desktop/procableswnd27.png",
+      desktop2x: "/assets/Sliderhome/desktop/procablesmac27.png",
     },
   },
   {
