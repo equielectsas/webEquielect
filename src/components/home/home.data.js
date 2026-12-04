@@ -36,6 +36,12 @@ export const BRANDS = [
       desktop: "/assets/Sliderhome/desktop/procableswnd27.png",
       desktop2x: "/assets/Sliderhome/desktop/procablesmac27.jpg",
     },
+    whatsappLink:
+      "https://wa.me/573146453033?text=" +
+      encodeURIComponent(
+        "Hola, quiero información sobre productos Prysmian Procables. ¿Me pueden asesorar?"
+      ),
+    whatsappClickArea: "full",
   },
   {
     name: "Legrand",
