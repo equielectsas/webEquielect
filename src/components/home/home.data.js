@@ -34,7 +34,7 @@ export const BRANDS = [
       tablet: "/assets/Sliderhome/tablet/procablestablet27.png",
       tablet2x: "/assets/Sliderhome/tablet/procablestablet27.png",
       desktop: "/assets/Sliderhome/desktop/procableswnd27.png",
-      desktop2x: "/assets/Sliderhome/desktop/procablesmac27.png",
+      desktop2x: "/assets/Sliderhome/desktop/procablesmac27.jpg",
     },
   },
   {
